@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Menu principal - Mercado de cambio</title>
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <header>
+    <h1>Menu principal: Mercado de cambio</h1>
+    <div class="user-info">
+      <span id="user-name">Hola, Usuario</span>
+      <button id="logout-btn" class="logout-btn">Cerrar sesión</button>
+    </div>
+  </header>
+
+  <div class="menu-container">
+    <div class="menu-item" data-target="aboutus.html">
+      <div class="item-content">
+        <div class="item-title">Sobre Nosotros</div>
+        <div class="icon-container">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="#333" stroke-width="2" fill="none"/>
+            <text x="12" y="17" font-size="14" font-weight="bold" text-anchor="middle" fill="#333">i</text>
+          </svg>
+        </div>
+        <button class="action-btn">Ir</button>
+      </div>
+    </div>
+
+    <div class="menu-item" data-target="bancosafiliados.html">
+      <div class="item-content">
+        <div class="item-title">Bancos Afiliados</div>
+        <div class="icon-container">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2L2 7v2h20V7L12 2z" fill="#333"/>
+            <rect x="4" y="10" width="2" height="8" fill="#333"/>
+            <rect x="8" y="10" width="2" height="8" fill="#333"/>
+            <rect x="14" y="10" width="2" height="8" fill="#333"/>
+            <rect x="18" y="10" width="2" height="8" fill="#333"/>
+            <rect x="2" y="19" width="20" height="2" fill="#333"/>
+            <text x="12" y="15" font-size="6" font-weight="bold" text-anchor="middle" fill="white">$</text>
+          </svg>
+        </div>
+        <button class="action-btn">Ir</button>
+      </div>
+    </div>
+
+    <div class="menu-item" data-target="compra.html">
+      <div class="item-content">
+        <div class="item-title">Compra</div>
+        <div class="icon-container">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM7.2 14.5l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.37-.66-.11-1.48-.87-1.48H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.45c-.73 1.34.23 2.93 1.75 2.93h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12z" fill="#333"/>
+          </svg>
+        </div>
+        <button class="action-btn">Ir</button>
+      </div>
+    </div>
+
+    <div class="menu-item" data-target="venta.html">
+      <div class="item-content">
+        <div class="item-title">Venta</div>
+        <div class="icon-container">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 3c1.93 0 3.5 1.57 3.5 3.5S13.93 13 12 13s-3.5-1.57-3.5-3.5S10.07 6 12 6zm7 13H5v-1.4c0-2.33 4.67-3.6 7-3.6s7 1.27 7 3.6V19z" fill="#333"/>
+            <text x="12" y="11" font-size="5" font-weight="bold" text-anchor="middle" fill="white">$</text>
+          </svg>
+        </div>
+        <button class="action-btn">Ir</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>

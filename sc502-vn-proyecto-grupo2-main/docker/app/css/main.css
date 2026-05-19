@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f5a742 0%, #e88b2f 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+/* legacy layout compatibility */
+.menu {
+  text-align: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* header / titulo */
+header {
+  text-align: center;
+  margin-bottom: 50px;
+  width: 100%;
+  max-width: 1200px;
+}
+
+.menu h1,
+header h1 {
+  font-size: 2.5em;
+  color: #ffffff;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+/* user info / logout */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: white;
+  font-size: 1.1em;
+  justify-content: center;
+}
+
+.user-info span {
+  font-weight: bold;
+}
+
+.logout-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 8px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: white;
+  color: #f5a742;
+}
+
+/* grid / opciones */
+.menu-container,
+.opciones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0;
+  list-style: none;
+}
+
+/* card-style items */
+.menu-item,
+.opcion {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* keep smaller card style compatibility */
+.opcion {
+  border-radius: 12px;
+  width: 100%;
+  max-width: 320px;
+  padding: 15px;
+  transition: transform 0.3s ease;
+  height: auto;
+}
+
+/* hover expand effect for main menu items */
+.menu-item:hover {
+  height: 300px;
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* content inside cards */
+.item-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.item-title {
+  color: #f5a742;
+  font-size: 1.3em;
+  font-weight: bold;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.menu-item:hover .item-title {
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.icon-container {
+  opacity: 0;
+  transform: scale(0);
+  transition: all 0.4s ease;
+  margin-bottom: 20px;
+}
+
+.menu-item:hover .icon-container {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.icon {
+  width: 120px;
+  height: 120px;
+  fill: #333;
+}
+
+/* action button */
+.action-btn {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  background: #f5a742;
+  color: white;
+  border: none;
+  padding: 12px 35px;
+  border-radius: 25px;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.menu-item:hover .action-btn {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.action-btn:hover {
+  background: #e88b2f;
+  transform: scale(1.05);
+}
+
+/* opciones specific styles (images, titles, buttons) */
+.opcion img {
+  width: 100%;
+  height: 150px;
+  border-radius: 10px;
+  object-fit: fill;
+  margin-bottom: 10px;
+}
+
+.opcion h3 {
+  font-size: 1em;
+  margin-bottom: 15px;
+  color: #f5a742;
+}
+
+button {
+  background-color: #ffffff;
+  border: 2px solid #f5a742;
+  padding: 10px 20px;
+  border-radius: 25px;
+  color: #f5a742;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #f5a742;
+  color: #ffffff;
+}
+
+/* responsiveness */
+@media (max-width: 600px) {
+  h1 { font-size: 1.8em; }
+  .menu-item { height: auto; }
+  .menu-item:hover { height: auto; transform: none; box-shadow: 0 8px 20px rgba(0,0,0,0.12); }
+}

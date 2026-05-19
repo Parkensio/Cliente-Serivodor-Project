@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Venta Exitosa</title>
+  <link rel="stylesheet" href="css/ventaexitosa.css" />
+</head>
+<body>
+  <div class="success-container">
+    <div class="success-card">
+      <div class="success-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      
+      <h1>¡Venta Exitosa!</h1>
+      <p class="subtitle">Tu transacción ha sido procesada correctamente</p>
+      
+      <div class="transaction-details">
+        <div class="detail-row">
+          <span class="label">Moneda:</span>
+          <span class="value" id="currency-sold">USD</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Cantidad:</span>
+          <span class="value" id="amount-sold">0.00</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Total Recibido:</span>
+          <span class="value total" id="total-received">0.00 CRC</span>
+        </div>
+        <div class="detail-row">
+          <span class="label">Fecha:</span>
+          <span class="value" id="transaction-date">--/--/----</span>
+        </div>
+      </div>
+
+      <div class="action-buttons">
+        <button id="new-sale-btn" class="btn btn-primary">Realizar otra venta</button>
+        <button id="logout-btn" class="btn btn-secondary">Cerrar sesión</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/ventaexitosa.js" defer></script>
+</body>
+</html>

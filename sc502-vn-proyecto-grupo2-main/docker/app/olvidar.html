@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Recuperar contraseña</title>
+  <link rel="stylesheet" href="./css/auth.css">
+</head>
+<body>
+  <div class="auth-background">
+    <div class="auth-card">
+      <h2>Recuperar contraseña</h2>
+
+      <div id="request-block">
+        <p>Introduce tu correo y te enviaremos instrucciones (demo devuelve token).</p>
+        <form id="request-form">
+          <label for="email">Correo electrónico</label>
+          <input id="email" name="email" type="email" required>
+          <div class="form-row">
+            <button type="submit" class="btn-primary">Enviar enlace</button>
+          </div>
+          <p id="request-msg" class="msg" style="display:none;"></p>
+        </form>
+      </div>
+
+      <div id="reset-block" style="display:none;">
+        <p>Introduce tu nueva contraseña</p>
+        <form id="reset-form">
+          <input type="hidden" id="reset-email">
+          <input type="hidden" id="reset-token">
+          <label for="newpass">Nueva contraseña</label>
+          <input id="newpass" type="password" minlength="6" required>
+          <label for="newconfirm">Confirmar contraseña</label>
+          <input id="newconfirm" type="password" minlength="6" required>
+          <div class="form-row">
+            <button type="submit" class="btn-primary">Restablecer contraseña</button>
+          </div>
+          <p id="reset-msg" class="msg" style="display:none;"></p>
+        </form>
+      </div>
+
+      <p class="muted"><a href="login.html">Volver a iniciar sesión</a></p>
+    </div>
+  </div>
+
+  <script src="./js/olvidar.js" defer></script>
+</body>
+</html>
